@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 960 302">
+  <title>One transfer across three clocks</title>
+  <desc>Block time 09:58, indexed at 10:02 and analysed at 10:05. The hour changes before indexing.</desc>
+  <rect width="960" height="302" rx="22" fill="#f4f6fd"/>
+  <path fill="#e8edff" d="M0 22Q0 0 22 0H321V302H22Q0 302 0 280Z"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <path stroke="#a9b9ee" stroke-dasharray="5 6" stroke-width="2" d="M321 0V302"/>
+    <rect x="270" y="16" width="102" height="37" rx="18" fill="#fff"/>
+    <text x="321" y="42" fill="#405687" font-size="23">10:00</text>
+    <path d="M66 153H894m-14-13 14 13-14 13" stroke="#7994ee" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M158 153H798" stroke="#2c4ee6" stroke-width="5"/>
+    <g fill="#17171d" font-weight="bold" font-size="48" letter-spacing="-2">
+      <text x="158" y="112">09:58</text>
+      <text x="478" y="112">10:02</text>
+      <text x="798" y="112">10:05</text>
+    </g>
+    <g stroke="#284de5" stroke-width="5" fill="white">
+      <circle cx="158" cy="153" r="13"/>
+      <circle cx="478" cy="153" r="13"/>
+      <circle cx="798" cy="153" r="13" fill="#cdfd52"/>
+    </g>
+    <g font-size="32" fill="#1e3fb8" font-weight="bold">
+      <text x="158" y="219">Block time</text>
+      <text x="478" y="219">Indexed</text>
+      <text x="798" y="219">Analysed</text>
+    </g>
+    <g font-size="24" fill="#435377">
+      <text x="158" y="257">On the network</text>
+      <text x="478" y="257">In the data set</text>
+      <text x="798" y="257">In the report</text>
+    </g>
+  </g>
+</svg>
